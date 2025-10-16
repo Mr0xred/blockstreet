@@ -1,0 +1,8 @@
+{
+  "txCount": 1,
+  "swapAmount": "0.01",
+  "supplyAmount": "1",
+  "borrowAmount": "0.01",
+  "minDelay": 3,
+  "maxDelay": 5
+}
